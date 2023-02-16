@@ -1,0 +1,31 @@
+# STEP1: fvmのインストール
+Flutter SDKのバージョン管理にfvmを利用しています。 <br>
+[手順](https://fvm.app/docs/getting_started/installation)に沿ってインストールしてください。<br>
+
+# STEP2: プロジェクトをクローンしVscodeで開きます。<br>
+
+flutter_app_template　をVscodeで開く。<br>
+```
+git clone https://github.com/LeoAndo/flutter_app_template.git
+cd flutter_app_template
+```
+
+# STEP3: Vscodeの拡張機能のインストール
+Vscodeの拡張機能でチーム内で統一させたいものは[extensions.json](https://github.com/LeoAndo/flutter_app_template/blob/develop/.vscode/extensions.json)に定義しています。<br>
+`extensions.json`に指定した拡張機能を以下の手順に沿ってインストールします。すでにインストール済みの人はスキップしいてください<br>
+
+<img width="520" alt="スクリーンショット 2023-02-15 15 18 20" src="https://user-images.githubusercontent.com/16476224/218948182-60d66445-dece-4f4d-9dab-b014305af058.png">
+
+1: 拡張機能ボタンをクリック<br>
+2: 入力欄に「@recommended」と入力する<br>
+3: 結果表示された拡張機能を全てインストールする (`extensions.json`の設定値により、ここの表示内容は変わります。)<br>
+
+# STEP4: アプリのデバック実行
+アプリ実行時のパラメータ設定をチーム内で統一させたいものは[launch.json](https://github.com/LeoAndo/flutter_app_template/blob/develop/.vscode/launch.json)に定義しています。<br>
+また、[Dart-define-from-file](https://github.com/LeoAndo/flutter_app_template/tree/develop/dart_define)を使ってビルドタイプごとの環境変数を切り替えています。<br>
+以下の通り、アプリのデバック実行を行ってください。<br>
+
+<img width="481" alt="スクリーンショット 2023-02-15 15 23 20" src="https://user-images.githubusercontent.com/16476224/218949044-a891f502-9f01-4728-8eaa-7ecd704f1af2.png">
+
+<img width="423" alt="スクリーンショット 2023-02-15 15 23 59" src="https://user-images.githubusercontent.com/16476224/218949149-05f35c18-0a59-4a83-bb69-d526731d2774.png">
+
