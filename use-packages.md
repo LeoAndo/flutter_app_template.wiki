@@ -1,4 +1,3 @@
-# 利用パッケージ
 利用パッケージは最小限にしたいので厳選した以下のみ導入しています。<br>
 https://pub.dev/packages/logger/versions<br>
 https://pub.dev/packages/freezed/versions<br>
