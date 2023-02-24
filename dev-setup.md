@@ -9,6 +9,12 @@ flutter_app_template　をVscodeで開く。<br>
 git clone https://github.com/LeoAndo/flutter_app_template.git
 cd flutter_app_template
 ```
+次に、Vscode上のターミナルで以下のコマンドを実行します。<br>
+https://github.com/LeoAndo/flutter_app_template/blob/develop/.fvm/fvm_config.json#L2 に記載のバージョンを指定してください。<br>
+```
+fvm use 3.7.3
+```
+コマンド実行が完了したらVS codeを再起動してください。
 
 # STEP3: Vscodeの拡張機能のインストール
 Vscodeの拡張機能でチーム内で統一させたいものは[extensions.json](https://github.com/LeoAndo/flutter_app_template/blob/develop/.vscode/extensions.json)に定義しています。<br>
